@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vijay B | Java & Frontend Developer Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+    }
+    .font-mono-code {
+      font-family: 'Fira Code', monospace;
+    }
+    .glass-card {
+      background: rgba(30, 41, 59, 0.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.15);
+    }
+    .gradient-text {
+      background: linear-gradient(135deg, #38bdf8, #818cf8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-out;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .skill-bar {
+      width: 0%;
+      transition: width 1.5s ease-in-out;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sky-500/30 selection:text-sky-200">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full z-50 glass-card border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#home" class="text-2xl font-extrabold tracking-tight gradient-text">Vijay B.</a>
+      <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-sky-400 transition">About</a>
+        <a href="#skills" class="hover:text-sky-400 transition">Skills</a>
+        <a href="#training" class="hover:text-sky-400 transition">Training</a>
+        <a href="#projects" class="hover:text-sky-400 transition">Projects</a>
+        <a href="#education" class="hover:text-sky-400 transition">Education</a>
+        <a href="#contact" class="hover:text-sky-400 transition">Contact</a>
+      </div>
+      <a href="#contact" class="px-4 py-2 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition shadow-lg shadow-sky-500/20">
+        Hire Me
+      </a>
+    </div>
+  </nav>
+
+  <!-- 1. Hero Section -->
+  <section id="home" class="min-h-screen flex items-center justify-center pt-20 px-6 relative overflow-hidden">
+    <div class="absolute top-1/4 -left-20 w-72 h-72 bg-sky-500/20 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-1/4 -right-20 w-72 h-72 bg-indigo-500/20 rounded-full blur-3xl"></div>
+
+    <div class="max-w-4xl mx-auto text-center relative z-10">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-card text-sky-400 text-xs font-medium mb-6 border border-sky-500/20">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Open for Entry-Level Software Developer Roles
+      </div>
+      <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6">
+        Hi, I'm <span class="gradient-text">Vijay B</span>
+      </h1>
+      <p class="text-xl md:text-2xl text-slate-300 font-mono-code mb-8 h-8">
+        <span id="typing-text"></span><span class="animate-pulse text-sky-400">|</span>
+      </p>
+      <p class="text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed text-lg">
+        B.Sc. Computer Science graduate from Annamalai University passionate about building clean, scalable Java backends, interactive React interfaces, and reliable SQL database solutions.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#projects" class="px-8 py-3.5 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 text-white font-semibold shadow-lg shadow-sky-500/25 transition">
+          Explore Projects
+        </a>
+        <a href="#contact" class="px-8 py-3.5 rounded-xl glass-card hover:border-sky-500/50 text-slate-200 font-semibold transition flex items-center gap-2">
+          <i class="fa-regular fa-paper-plane"></i> Get In Touch
+        </a>
+      </div>
+      <div class="mt-16 animate-bounce text-slate-500">
+        <a href="#about"><i class="fa-solid fa-chevron-down text-xl"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. About Me Section -->
+  <section id="about" class="py-28 px-6 border-t border-slate-800/50">
+    <div class="max-w-6xl mx-auto reveal">
+      <div class="flex items-center gap-4 mb-12">
+        <span class="text-sky-400 font-mono-code text-lg">01.</span>
+        <h2 class="text-3xl md:text-4xl font-bold">About Me</h2>
+        <div class="h-px bg-slate-800 flex-grow"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6 text-slate-300 leading-relaxed text-lg">
+          <p>
+            I am a detail-oriented Computer Science graduate with a strong foundation in <span class="text-sky-400 font-medium">Core & Advanced Java, SQL, and React JS</span>. I enjoy turning complex problems into simple, maintainable code.
+          </p>
+          <p>
+            During my degree at <span class="text-white font-medium">Annamalai University</span> (7.37 CGPA / 70.67 Percentage), I developed hands-on project experience building a <span class="text-indigo-400 font-medium">Payroll Management System</span> and completed specialized technical training at QSpiders.
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4">
+            <div class="glass-card p-4 rounded-xl text-center">
+              <div class="text-2xl font-bold text-sky-400">7.37</div>
+              <div class="text-xs text-slate-400 mt-1">CGPA (B.Sc CS)</div>
+            </div>
+            <div class="glass-card p-4 rounded-xl text-center">
+              <div class="text-2xl font-bold text-indigo-400">70.67%</div>
+              <div class="text-xs text-slate-400 mt-1">Overall Percentage</div>
+            </div>
+            <div class="glass-card p-4 rounded-xl text-center col-span-2 sm:col-span-1">
+              <div class="text-2xl font-bold text-emerald-400">Pass</div>
+              <div class="text-xs text-slate-400 mt-1">First Class</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Code Snippet Card -->
+        <div class="glass-card rounded-2xl overflow-hidden border border-slate-700/60 shadow-2xl">
+          <div class="bg-slate-900/90 px-4 py-3 flex items-center gap-2 border-b border-slate-800">
+            <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+            <span class="w-3 h-3 rounded-full bg-amber-500"></span>
+            <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+            <span class="text-xs text-slate-400 font-mono-code ml-2">Developer.java</span>
+          </div>
+          <pre class="p-6 text-sm font-mono-code text-slate-300 overflow-x-auto leading-relaxed"><code><span class="text-indigo-400">public class</span> <span class="text-sky-400">VijayB</span> {
+  <span class="text-indigo-400">String</span> role = <span class="text-emerald-400">"Java & Frontend Developer"</span>;
+  <span class="text-indigo-400">String</span> education = <span class="text-emerald-400">"B.Sc Computer Science"</span>;
+  <span class="text-indigo-400">String</span> location = <span class="text-emerald-400">"Tamil Nadu, India"</span>;
+
+  <span class="text-indigo-400">String[]</span> skills = {
+    <span class="text-emerald-400">"Core Java"</span>, <span class="text-emerald-400">"Advanced Java"</span>,
+    <span class="text-emerald-400">"SQL"</span>, <span class="text-emerald-400">"React JS"</span>, <span class="text-emerald-400">"Manual Testing"</span>
+  };
+
+  <span class="text-indigo-400">boolean</span> readyToBuildAwesomeThings() {
+    <span class="text-indigo-400">return true</span>;
+  }
+}</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Technical Skills Section -->
+  <section id="skills" class="py-28 px-6 bg-slate-900/40 border-t border-slate-800/50">
+    <div class="max-w-6xl mx-auto reveal">
+      <div class="flex items-center gap-4 mb-12">
+        <span class="text-sky-400 font-mono-code text-lg">02.</span>
+        <h2 class="text-3xl md:text-4xl font-bold">Technical Skills</h2>
+        <div class="h-px bg-slate-800 flex-grow"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10">
+        <!-- Skill Progress Bars -->
+        <div class="glass-card p-8 rounded-2xl space-y-6">
+          <h3 class="text-xl font-semibold text-white mb-4 flex items-center gap-2">
+            <i class="fa-solid fa-code text-sky-400"></i> Core Stack
+          </h3>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span class="font-medium text-slate-200">Core & Advanced Java</span>
+              <span class="text-sky-400">85%</span>
+            </div>
+            <div class="w-full bg-slate-800 rounded-full h-2.5 overflow-hidden">
+              <div class="skill-bar bg-gradient-to-r from-sky-500 to-indigo-500 h-2.5 rounded-full" data-width="85%"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span class="font-medium text-slate-200">SQL & Database Management</span>
+              <span class="text-sky-400">80%</span>
+            </div>
+            <div class="w-full bg-slate-800 rounded-full h-2.5 overflow-hidden">
+              <div class="skill-bar bg-gradient-to-r from-sky-500 to-indigo-500 h-2.5 rounded-full" data-width="80%"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span class="font-medium text-slate-200">React JS / HTML / CSS</span>
+              <span class="text-sky-400">75%</span>
+            </div>
+            <div class="w-full bg-slate-800 rounded-full h-2.5 overflow-hidden">
+              <div class="skill-bar bg-gradient-to-r from-sky-500 to-indigo-500 h-2.5 rounded-full" data-width="75%"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span class="font-medium text-slate-200">Manual Testing & QA</span>
+              <span class="text-sky-400">75%</span>
+            </div>
+            <div class="w-full bg-slate-800 rounded-full h-2.5 overflow-hidden">
+              <div class="skill-bar bg-gradient-to-r from-sky-500 to-indigo-500 h-2.5 rounded-full" data-width="75%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Badges Grid -->
+        <div class="grid grid-cols-2 gap-4">
+          <div class="glass-card p-6 rounded-2xl hover:border-sky-500/40 transition group">
+            <i class="fa-brands fa-java text-4xl text-sky-400 mb-4 group-hover:scale-110 transition"></i>
+            <h4 class="font-semibold text-white">Java</h4>
+            <p class="text-sm text-slate-400 mt-1">OOPs, Collections, JDBC, Exception Handling</p>
+          </div>
+          <div class="glass-card p-6 rounded-2xl hover:border-indigo-500/40 transition group">
+            <i class="fa-solid fa-database text-4xl text-indigo-400 mb-4 group-hover:scale-110 transition"></i>
+            <h4 class="font-semibold text-white">SQL</h4>
+            <p class="text-sm text-slate-400 mt-1">Queries, Joins, Subqueries, Normalization</p>
+          </div>
+          <div class="glass-card p-6 rounded-2xl hover:border-cyan-500/40 transition group">
+            <i class="fa-brands fa-react text-4xl text-cyan-400 mb-4 group-hover:scale-110 transition"></i>
+            <h4 class="font-semibold text-white">Frontend</h4>
+            <p class="text-sm text-slate-400 mt-1">React JS, HTML5, CSS3, Responsive UI</p>
+          </div>
+          <div class="glass-card p-6 rounded-2xl hover:border-emerald-500/40 transition group">
+            <i class="fa-solid fa-bug-slash text-4xl text-emerald-400 mb-4 group-hover:scale-110 transition"></i>
+            <h4 class="font-semibold text-white">Testing & Tools</h4>
+            <p class="text-sm text-slate-400 mt-1">Manual Testing, SDLC, STLC, Git, GitHub</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Technical Training Section -->
+  <section id="training" class="py-28 px-6 border-t border-slate-800/50">
+    <div class="max-w-6xl mx-auto reveal">
+      <div class="flex items-center gap-4 mb-12">
+        <span class="text-sky-400 font-mono-code text-lg">03.</span>
+        <h2 class="text-3xl md:text-4xl font-bold">Technical Training</h2>
+        <div class="h-px bg-slate-800 flex-grow"></div>
+      </div>
+
+      <div class="glass-card p-8 md:p-10 rounded-3xl border-l-4 border-sky-500 relative overflow-hidden">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+          <div>
+            <span class="text-sky-400 text-sm font-mono-code uppercase tracking-wider">Industry Training</span>
+            <h3 class="text-2xl font-bold text-white mt-1">QSpiders – Software Development & Testing</h3>
+          </div>
+          <span class="px-4 py-1.5 rounded-full bg-sky-500/10 text-sky-400 border border-sky-500/20 text-sm font-medium w-fit">
+            Completed
+          </span>
+        </div>
+        <p class="text-slate-300 leading-relaxed mb-6">
+          Intensive practical training focused on full-stack development fundamentals, real-time coding exercises, database design, and software testing methodologies.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-300 text-sm">Core Java</span>
+          <span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-300 text-sm">Advanced Java</span>
+          <span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-300 text-sm">SQL</span>
+          <span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-300 text-sm">React JS</span>
+          <span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-300 text-sm">Manual Testing</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Featured Project Section -->
+  <section id="projects" class="py-28 px-6 bg-slate-900/40 border-t border-slate-800/50">
+    <div class="max-w-6xl mx-auto reveal">
+      <div class="flex items-center gap-4 mb-12">
+        <span class="text-sky-400 font-mono-code text-lg">04.</span>
+        <h2 class="text-3xl md:text-4xl font-bold">Featured Project</h2>
+        <div class="h-px bg-slate-800 flex-grow"></div>
+      </div>
+
+      <div class="glass-card rounded-3xl overflow-hidden grid md:grid-cols-5 border border-slate-700/60 hover:border-sky-500/40 transition">
+        <div class="md:col-span-2 bg-gradient-to-br from-sky-900/50 to-indigo-900/50 p-10 flex flex-col justify-center items-center text-center border-b md:border-b-0 md:border-r border-slate-800">
+          <div class="w-20 h-20 rounded-2xl bg-sky-500/20 flex items-center justify-center mb-6 border border-sky-400/30">
+            <i class="fa-solid fa-file-invoice-dollar text-4xl text-sky-400"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-white">Payroll Management System</h3>
+          <p class="text-sky-300/80 text-sm mt-2">Academic Project</p>
+        </div>
+        <div class="md:col-span-3 p-8 md:p-10 flex flex-col justify-center">
+          <p class="text-slate-300 leading-relaxed mb-6">
+            A structured software solution designed to automate employee salary calculation, manage attendance records, calculate allowances and deductions, and generate accurate monthly payslips with minimal manual effort.
+          </p>
+          <ul class="space-y-3 text-slate-300 text-sm mb-8">
+            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-400"></i> Automated salary computation & deduction tracking</li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-400"></i> Structured SQL database for employee & payroll records</li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-400"></i> Clean reporting and easy record retrieval</li>
+          </ul>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-3 py-1 rounded-full bg-sky-500/10 text-sky-400 text-xs font-mono-code">Java</span>
+            <span class="px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-400 text-xs font-mono-code">SQL</span>
+            <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-mono-code">CRUD Operations</span>
+          </div>
+          <a href="https://github.com/" target="_blank" class="inline-flex items-center gap-2 text-sky-400 hover:text-sky-300 font-semibold transition w-fit">
+            <i class="fa-brands fa-github text-lg"></i> View on GitHub <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Education Timeline -->
+  <section id="education" class="py-28 px-6 border-t border-slate-800/50">
+    <div class="max-w-4xl mx-auto reveal">
+      <div class="flex items-center gap-4 mb-12">
+        <span class="text-sky-400 font-mono-code text-lg">05.</span>
+        <h2 class="text-3xl md:text-4xl font-bold">Education</h2>
+        <div class="h-px bg-slate-800 flex-grow"></div>
+      </div>
+
+      <div class="relative border-l-2 border-slate-800 pl-8 space-y-12 ml-3">
+        <!-- Item 1 -->
+        <div class="relative">
+          <span class="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-sky-500 border-4 border-slate-950"></span>
+          <div class="glass-card p-6 rounded-2xl">
+            <span class="text-sky-400 font-mono-code text-xs">Undergraduate Degree</span>
+            <h3 class="text-xl font-bold text-white mt-1">B.Sc. Computer Science</h3>
+            <p class="text-slate-300 mt-1">Annamalai University, Tamil Nadu</p>
+            <div class="flex flex-wrap gap-4 mt-4 text-sm">
+              <span class="px-3 py-1 rounded-lg bg-slate-800 text-sky-300 font-medium">7.37 CGPA</span>
+              <span class="px-3 py-1 rounded-lg bg-slate-800 text-indigo-300 font-medium">70.67 Percentage</span>
+              <span class="px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-400 font-medium">Result: Pass</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="relative">
+          <span class="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-indigo-500 border-4 border-slate-950"></span>
+          <div class="glass-card p-6 rounded-2xl">
+            <span class="text-indigo-400 font-mono-code text-xs">Higher Secondary</span>
+            <h3 class="text-xl font-bold text-white mt-1">HSC (12th Standard)</h3>
+            <p class="text-slate-300 mt-1">Government Model Higher Secondary School</p>
+            <p class="text-slate-400 text-sm mt-1">Emapur, Tamil Nadu</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Languages & Location -->
+  <section class="py-20 px-6 bg-slate-900/40 border-t border-slate-800/50">
+    <div class="max-w-4xl mx-auto reveal grid sm:grid-cols-2 gap-6">
+      <div class="glass-card p-6 rounded-2xl flex items-center gap-5">
+        <div class="w-12 h-12 rounded-xl bg-sky-500/10 flex items-center justify-center text-sky-400 text-xl">
+          <i class="fa-solid fa-language"></i>
+        </div>
+        <div>
+          <h4 class="font-bold text-white">Languages Known</h4>
+          <p class="text-slate-400 text-sm mt-1">Tamil (Native) • English</p>
+        </div>
+      </div>
+      <div class="glass-card p-6 rounded-2xl flex items-center gap-5">
+        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 text-xl">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+        <div>
+          <h4 class="font-bold text-white">Location</h4>
+          <p class="text-slate-400 text-sm mt-1">Tamil Nadu, India</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Contact Section -->
+  <section id="contact" class="py-28 px-6 border-t border-slate-800/50">
+    <div class="max-w-3xl mx-auto reveal">
+      <div class="text-center mb-12">
+        <span class="text-sky-400 font-mono-code text-sm">06. What's Next?</span>
+        <h2 class="text-3xl md:text-5xl font-bold mt-2 mb-4">Get In Touch</h2>
+        <p class="text-slate-400">I'm actively looking for entry-level developer opportunities. Feel free to drop a message!</p>
+      </div>
+
+      <form id="contact-form" class="glass-card p-8 rounded-3xl space-y-6">
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-sm text-slate-300 mb-2">Your Name</label>
+            <input type="text" required placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 focus:border-sky-500 outline-none text-white transition" />
+          </div>
+          <div>
+            <label class="block text-sm text-slate-300 mb-2">Email Address</label>
+            <input type="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 focus:border-sky-500 outline-none text-white transition" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-sm text-slate-300 mb-2">Message</label>
+          <textarea rows="4" required placeholder="Hi Vijay, I'd love to connect regarding..." class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 focus:border-sky-500 outline-none text-white transition"></textarea>
+        </div>
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 text-white font-semibold shadow-lg shadow-sky-500/20 transition">
+          Send Message
+        </button>
+      </form>
+
+      <!-- Toast Message -->
+      <div id="toast" class="hidden mt-4 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-center text-sm font-medium">
+        Message sent successfully! Thanks for reaching out.
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 px-6 border-t border-slate-800/80 text-center">
+    <div class="flex justify-center gap-6 mb-4 text-slate-400 text-xl">
+      <a href="https://github.com/" target="_blank" class="hover:text-sky-400 transition"><i class="fa-brands fa-github"></i></a>
+      <a href="https://linkedin.com/" target="_blank" class="hover:text-sky-400 transition"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="mailto:example@email.com" class="hover:text-sky-400 transition"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <p class="text-slate-500 text-sm">Designed & Built by <span class="text-slate-300 font-medium">Vijay B</span> © 2026</p>
+    <a href="#home" class="inline-block mt-4 text-xs text-sky-400 hover:underline">Back to Top ↑</a>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Typing Effect
+    const words = ["Java Developer", "SQL Enthusiast", "React JS Frontend Learner", "Manual Tester"];
+    let wordIndex = 0, charIndex = 0, isDeleting = false;
+    const typingEl = document.getElementById("typing-text");
+
+    function type() {
+      const current = words[wordIndex];
+      typingEl.textContent = isDeleting ? current.substring(0, charIndex--) : current.substring(0, charIndex++);
+      if (!isDeleting && charIndex === current.length + 1) {
+        isDeleting = true;
+        setTimeout(type, 1500);
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        setTimeout(type, 400);
+      } else {
+        setTimeout(type, isDeleting ? 50 : 100);
+      }
+    }
+    type();
+
+    // Scroll Reveal & Skill Bars
+    const reveals = document.querySelectorAll(".reveal");
+    const skillBars = document.querySelectorAll(".skill-bar");
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("active");
+          if (entry.target.querySelector(".skill-bar")) {
+            skillBars.forEach(bar => bar.style.width = bar.dataset.width);
+          }
+        }
+      });
+    }, { threshold: 0.15 });
+
+    reveals.forEach(el => observer.observe(el));
+
+    // Contact Form Submit
+    document.getElementById("contact-form").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const toast = document.getElementById("toast");
+      toast.classList.remove("hidden");
+      this.reset();
+      setTimeout(() => toast.classList.add("hidden"), 4000);
+    });
+  </script>
+</body>
+</html>
